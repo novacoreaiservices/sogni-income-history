@@ -1,14 +1,14 @@
 # Sogni Monthly Income Forecast
 
-Updated 2026-11-28 15:58 UTC. FX: 1 USD = 1.424385 CAD.
+Updated 2026-11-28 16:58 UTC. FX: 1 USD = 1.424385 CAD.
 
 ## Month to date (November 2026)
 
-- Subscription (est.): US$167.04 / CA$237.93
-- PAYG (est.): US$697.92 / CA$994.11
-- Combined: US$864.96 / CA$1,232.04
+- Subscription (est.): US$167.02 / CA$237.90
+- PAYG (est.): US$699.22 / CA$995.96
+- Combined: US$866.24 / CA$1,233.86
 - Subscription render units: 358,448
-- Per worker MTD: #462 US$84.62 (181,582 units), #463 US$64.85 (139,174 units), #478 US$17.56 (37,692 units)
+- Per worker MTD: #462 US$84.61 (181,582 units), #463 US$64.85 (139,174 units), #478 US$17.56 (37,692 units)
 
 ## Yesterday closed (Nov 17)
 
@@ -100,11 +100,11 @@ Updated 2026-11-28 15:58 UTC. FX: 1 USD = 1.424385 CAD.
 
 ## Yesterday closed (Nov 27)
 
-- PAYG US$21.84, subscription US$0.00, total US$21.84 / CA$31.10 (captured 15:58 UTC; day frozen; PAYG-only extended through Nov 27 by user decision — sub $0 is deliberate, not an anomaly)
+- PAYG US$21.84, subscription US$0.00, total US$21.84 / CA$31.10 (captured 16:58 UTC; day frozen; PAYG-only extended through Nov 27 by user decision — sub $0 is deliberate, not an anomaly)
 
 ## Today in progress (Nov 28)
 
-- PAYG US$23.57, subscription US$0.00, total US$23.57 / CA$33.57 (captured 15:58 UTC)
+- PAYG US$24.88, subscription US$0.00, total US$24.88 / CA$35.44 (captured 16:58 UTC)
 
 ## October 2026 — final (estimates, CORRECTED 2026-11-01)
 
@@ -127,7 +127,7 @@ Updated 2026-11-28 15:58 UTC. FX: 1 USD = 1.424385 CAD.
 
 ## November month-end forecast
 
-- Pace-based projection (Nov 28, 15:58 UTC; 92.2% of month elapsed): subscription ~US$181 / CA$258.00, PAYG ~US$757 / CA$1,077.98, combined ~US$938 / CA$1,335.98. Assumes PAYG-only continues and the projected pool rate (0.0004660/unit) holds; November's pool is still forming (US$122,430 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
+- Pace-based projection (Nov 28, 16:58 UTC; 92.4% of month elapsed): subscription ~US$181 / CA$257.58, PAYG ~US$757 / CA$1,078.36, combined ~US$938 / CA$1,335.94. Assumes PAYG-only continues and the projected pool rate (0.0004660/unit) holds; November's pool is still forming (US$122,448 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
 
 ## November 15 reconciliation (checked 2026-11-16 09:00 EST — dashboard.sogni.ai/subscription-earnings)
 
