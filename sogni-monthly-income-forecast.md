@@ -127,7 +127,7 @@ Updated 2026-11-28 23:58 UTC. FX: 1 USD = 1.424385 CAD.
 
 ## November month-end forecast
 
-- Pace-based projection (Nov 28, 23:58 UTC; 93.3% of month elapsed): subscription ~US$179 / CA$254.66, PAYG ~US$756 / CA$1,076.92, combined ~US$935 / CA$1,331.58. Assumes PAYG-only continues and the projected pool rate (0.0004655/unit) holds; November's pool is still forming (US$122,549 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
+- Pace-based projection (Nov 28, 23:58 UTC; 93.3% of month elapsed): subscription ~US$179 / CA$254.66, PAYG ~US$756 / CA$1,076.91, combined ~US$935 / CA$1,331.57. Assumes PAYG-only continues and the projected pool rate (0.0004655/unit) holds; November's pool is still forming (US$122,549 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
 
 ## November 15 reconciliation (checked 2026-11-16 09:00 EST — dashboard.sogni.ai/subscription-earnings)
 
