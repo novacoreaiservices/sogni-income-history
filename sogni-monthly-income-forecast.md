@@ -1,12 +1,12 @@
 # Sogni Monthly Income Forecast
 
-Updated 2026-12-03 01:58 UTC. FX: 1 USD = 1.42381 CAD.
+Updated 2026-12-03 02:58 UTC. FX: 1 USD = 1.42381 CAD.
 
 ## Month to date (November 2026)
 
 - Subscription (est.): US$0.00 / CA$0.00
-- PAYG (est.): US$29.13 / CA$41.48
-- Combined: US$29.13 / CA$41.48
+- PAYG (est.): US$29.59 / CA$42.13
+- Combined: US$29.59 / CA$42.13
 - Subscription render units: 0
 - Per worker MTD: #462 US$83.94 (181,582 units), #463 US$64.33 (139,174 units), #478 US$17.42 (37,692 units)
 
@@ -120,11 +120,11 @@ Updated 2026-12-03 01:58 UTC. FX: 1 USD = 1.42381 CAD.
 
 ## Yesterday closed (Dec 2)
 
-- PAYG US$14.22, subscription US$0.00, total US$14.22 / CA$20.24 (captured 01:58 UTC; day frozen; PAYG-only extended through Dec 2 by user decision — sub $0 is deliberate, not an anomaly)
+- PAYG US$14.22, subscription US$0.00, total US$14.22 / CA$20.24 (captured 02:58 UTC; day frozen; PAYG-only extended through Dec 2 by user decision — sub $0 is deliberate, not an anomaly)
 
 ## Today in progress (Dec 3)
 
-- PAYG US$0.60, subscription US$0.00, total US$0.60 / CA$0.85 (captured 01:58 UTC)
+- PAYG US$1.06, subscription US$0.00, total US$1.06 / CA$1.51 (captured 02:58 UTC)
 
 ## October 2026 — final (estimates, CORRECTED 2026-11-01)
 
@@ -147,7 +147,7 @@ Updated 2026-12-03 01:58 UTC. FX: 1 USD = 1.42381 CAD.
 
 ## November month-end forecast
 
-- Pace-based projection (Dec 3, 01:58 UTC; 6.7% of month elapsed): subscription ~US$0 / CA$0.00, PAYG ~US$434 / CA$617.40, combined ~US$434 / CA$617.40. Assumes PAYG-only continues and the projected pool rate (0.0000000/unit) holds; November's pool is still forming (US$0 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
+- Pace-based projection (Dec 3, 02:58 UTC; 6.9% of month elapsed): subscription ~US$0 / CA$0.00, PAYG ~US$432 / CA$614.85, combined ~US$432 / CA$614.85. Assumes PAYG-only continues and the projected pool rate (0.0000000/unit) holds; November's pool is still forming (US$0 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
 
 ## November 15 reconciliation (checked 2026-11-16 09:00 EST — dashboard.sogni.ai/subscription-earnings)
 
