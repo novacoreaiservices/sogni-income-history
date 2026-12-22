@@ -1,12 +1,12 @@
 # Sogni Monthly Income Forecast
 
-Updated 2026-12-22 3:59 PM EST. FX: 1 USD = 1.438659 CAD.
+Updated 2026-12-22 4:59 PM EST. FX: 1 USD = 1.438659 CAD.
 
 ## Month to date (November 2026)
 
 - Subscription (est.): US$18.26 / CA$26.27
-- PAYG (est.): US$587.19 / CA$844.77
-- Combined: US$605.45 / CA$871.04
+- PAYG (est.): US$589.13 / CA$847.56
+- Combined: US$607.39 / CA$873.83
 - Subscription render units: 43,137
 - Per worker MTD: #462 US$7.98 (18,850 units), #463 US$5.98 (14,127 units), #467 US$2.22 (5,241 units), #478 US$2.08 (4,920 units)
 
@@ -196,11 +196,11 @@ Updated 2026-12-22 3:59 PM EST. FX: 1 USD = 1.438659 CAD.
 
 ## Yesterday closed (Dec 21)
 
-- PAYG US$48.96, subscription US$0.00, total US$48.96 / CA$70.43 (captured 3:59 PM EST; day frozen; PAYG-only extended through Dec 21 by user decision — sub $0 is deliberate, not an anomaly)
+- PAYG US$48.96, subscription US$0.00, total US$48.96 / CA$70.43 (captured 4:59 PM EST; day frozen; PAYG-only extended through Dec 21 by user decision — sub $0 is deliberate, not an anomaly)
 
 ## Today in progress (Dec 22)
 
-- PAYG US$42.80, subscription US$0.00, total US$42.80 / CA$61.57 (captured 3:59 PM EST)
+- PAYG US$44.74, subscription US$0.00, total US$44.74 / CA$64.37 (captured 4:59 PM EST)
 
 ## October 2026 — final (estimates, CORRECTED 2026-11-01)
 
@@ -223,7 +223,7 @@ Updated 2026-12-22 3:59 PM EST. FX: 1 USD = 1.438659 CAD.
 
 ## November month-end forecast
 
-- Pace-based projection (Dec 22, 3:59 PM EST; 70.6% of month elapsed): subscription ~US$26 / CA$37.23, PAYG ~US$832 / CA$1,197.18, combined ~US$858 / CA$1,234.41. Assumes PAYG-only continues and the projected pool rate (0.0004232/unit) holds; November's pool is still forming (US$145,709 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
+- Pace-based projection (Dec 22, 4:59 PM EST; 70.7% of month elapsed): subscription ~US$26 / CA$37.16, PAYG ~US$833 / CA$1,198.85, combined ~US$859 / CA$1,236.00. Assumes PAYG-only continues and the projected pool rate (0.0004233/unit) holds; November's pool is still forming (US$145,782 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
 
 ## November 15 reconciliation (checked 2026-11-16 09:00 EST — dashboard.sogni.ai/subscription-earnings)
 
