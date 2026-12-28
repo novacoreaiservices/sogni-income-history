@@ -1,12 +1,12 @@
 # Sogni Monthly Income Forecast
 
-Updated 2026-12-28 6:59 AM EST. FX: 1 USD = 1.434428 CAD.
+Updated 2026-12-28 7:59 AM EST. FX: 1 USD = 1.434428 CAD.
 
 ## Month to date (November 2026)
 
 - Subscription (est.): US$18.59 / CA$26.67
-- PAYG (est.): US$795.62 / CA$1,141.26
-- Combined: US$814.21 / CA$1,167.93
+- PAYG (est.): US$797.63 / CA$1,144.14
+- Combined: US$816.22 / CA$1,170.81
 - Subscription render units: 43,137
 - Per worker MTD: #462 US$8.12 (18,850 units), #463 US$6.09 (14,127 units), #467 US$2.26 (5,241 units), #478 US$2.12 (4,920 units)
 
@@ -220,11 +220,11 @@ Updated 2026-12-28 6:59 AM EST. FX: 1 USD = 1.434428 CAD.
 
 ## Yesterday closed (Dec 27)
 
-- PAYG US$44.84, subscription US$0.00, total US$44.84 / CA$64.32 (captured 6:59 AM EST; day frozen; PAYG-only extended through Dec 27 by user decision — sub $0 is deliberate, not an anomaly)
+- PAYG US$44.84, subscription US$0.00, total US$44.84 / CA$64.32 (captured 7:59 AM EST; day frozen; PAYG-only extended through Dec 27 by user decision — sub $0 is deliberate, not an anomaly)
 
 ## Today in progress (Dec 28)
 
-- PAYG US$17.44, subscription US$0.00, total US$17.44 / CA$25.02 (captured 6:59 AM EST)
+- PAYG US$19.45, subscription US$0.00, total US$19.45 / CA$27.90 (captured 7:59 AM EST)
 
 ## October 2026 — final (estimates, CORRECTED 2026-11-01)
 
@@ -247,7 +247,7 @@ Updated 2026-12-28 6:59 AM EST. FX: 1 USD = 1.434428 CAD.
 
 ## November month-end forecast
 
-- Pace-based projection (Dec 28, 6:59 AM EST; 88.7% of month elapsed): subscription ~US$21 / CA$30.06, PAYG ~US$897 / CA$1,286.53, combined ~US$918 / CA$1,316.59. Assumes PAYG-only continues and the projected pool rate (0.0004310/unit) holds; November's pool is still forming (US$152,846 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
+- Pace-based projection (Dec 28, 7:59 AM EST; 88.8% of month elapsed): subscription ~US$21 / CA$30.01, PAYG ~US$898 / CA$1,287.83, combined ~US$919 / CA$1,317.84. Assumes PAYG-only continues and the projected pool rate (0.0004309/unit) holds; November's pool is still forming (US$152,867 vs October's US$102,921 final pool), so the rate — and the projection — can still move.
 
 ## November 15 reconciliation (checked 2026-11-16 09:00 EST — dashboard.sogni.ai/subscription-earnings)
 
